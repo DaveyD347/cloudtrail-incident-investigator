@@ -1,0 +1,59 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T10:00:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.24",
+      "userAgent": "SyntheticBrowser/1.0",
+      "responseElements": {"ConsoleLogin": "Success"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDABENIGN01", "arn": "arn:aws:iam::111122223333:user/weekday-operator"},
+      "eventID": "benign-login-001",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T10:05:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBucket",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.24",
+      "userAgent": "SyntheticBrowser/1.0",
+      "requestParameters": {"bucketName": "fictional-reports"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDABENIGN01", "arn": "arn:aws:iam::111122223333:user/weekday-operator"},
+      "eventID": "benign-list-001",
+      "readOnly": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T10:10:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.24",
+      "userAgent": "SyntheticBrowser/1.0",
+      "errorMessage": "Failed authentication",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDABENIGN01", "arn": "arn:aws:iam::111122223333:user/weekday-operator"},
+      "eventID": "benign-fail-001",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T10:12:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.24",
+      "userAgent": "SyntheticBrowser/1.0",
+      "errorMessage": "Failed authentication",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDABENIGN01", "arn": "arn:aws:iam::111122223333:user/weekday-operator"},
+      "eventID": "benign-fail-002",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    }
+  ]
+}

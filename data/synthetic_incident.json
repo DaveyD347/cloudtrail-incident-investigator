@@ -1,0 +1,112 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:00:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "errorMessage": "Failed authentication",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-fail-001",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:02:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "errorMessage": "Failed authentication",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-fail-002",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:04:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "errorMessage": "Failed authentication",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-fail-003",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:07:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "responseElements": {"ConsoleLogin": "Success"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-success-001",
+      "readOnly": false,
+      "eventType": "AwsConsoleSignIn"
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:10:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "requestParameters": {"userName": "analyst"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-key-001",
+      "readOnly": false
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:12:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "requestParameters": {"userName": "analyst", "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-policy-001",
+      "readOnly": false
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:14:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-discovery-001",
+      "readOnly": true
+    },
+    {
+      "eventVersion": "1.08",
+      "eventTime": "2026-03-12T09:16:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userAgent": "SyntheticBrowser/1.0",
+      "requestParameters": {"bucketName": "fictional-finance-archive", "key": "quarterly/summary.csv"},
+      "userIdentity": {"type": "IAMUser", "principalId": "AIDAEXAMPLE42", "arn": "arn:aws:iam::111122223333:user/analyst"},
+      "eventID": "synthetic-data-001",
+      "readOnly": true,
+      "resources": [{"type": "AWS::S3::Object", "ARN": "arn:aws:s3:::fictional-finance-archive/quarterly/summary.csv"}]
+    }
+  ]
+}
